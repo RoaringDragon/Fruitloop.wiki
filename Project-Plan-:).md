@@ -70,9 +70,6 @@ Sickness | 3 | 1.5 | 4.5 | Stay warm, Extra work after recovery | Self
 Tools | 2.5 | 3 | 7.5 | Find alternative, Seek support | Group
 
 
-
-
-
 #  9. References
 Insert citations to scientific publications, websites etc. throughout the text and list the references here. Use the IBG styles for references. See “Presenting Science” https://ibg.uu.se/digitalAssets/334/c_334486-l_1-k_presenting-science-2019-en-tryck.pdf
 
@@ -87,7 +84,7 @@ Insert citations to scientific publications, websites etc. throughout the text a
 
 [Wendorf F, Close AE, Schild R, Wasylikowa K, Housley RA, Harlan JR, Królik H. 1992. Saharan exploitation of plants 8,000 years BP. Nature 359: 721–724.](https://www.zotero.org/google-docs/?lTYcoe)
 
-# Appendix 
+# Appendices
 ## Appendix A  
 [Time table, Gantt chart])https://docs.google.com/spreadsheets/d/1D2hRlHyhQ82dMtjmvURvRwRUexcHZOiJr19ncEZDV0E/edit#gid=0)
 ## Appendix B  

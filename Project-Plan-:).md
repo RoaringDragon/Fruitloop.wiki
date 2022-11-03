@@ -86,3 +86,10 @@ Insert citations to scientific publications, websites etc. throughout the text a
 [Schlebusch CM, Skoglund P, Sjödin P, Gattepaille LM, Hernandez D, Jay F, Li S, De Jongh M, Singleton A, Blum MGB, Soodyall H, Jakobsson M. 2012. Genomic variation in seven Khoe-San groups reveals adaptation and complex African history. Science (New York, NY) 338: 374–379.](https://www.zotero.org/google-docs/?lTYcoe)
 
 [Wendorf F, Close AE, Schild R, Wasylikowa K, Housley RA, Harlan JR, Królik H. 1992. Saharan exploitation of plants 8,000 years BP. Nature 359: 721–724.](https://www.zotero.org/google-docs/?lTYcoe)
+
+# Appendix 
+## Appendix A - [Time table, Gantt chart])https://docs.google.com/spreadsheets/d/1D2hRlHyhQ82dMtjmvURvRwRUexcHZOiJr19ncEZDV0E/edit#gid=0)
+## Appendix B - [Group contract]()
+
+
+

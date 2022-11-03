@@ -89,7 +89,7 @@ Insert citations to scientific publications, websites etc. throughout the text a
 
 # Appendix 
 ## Appendix A - [Time table, Gantt chart])https://docs.google.com/spreadsheets/d/1D2hRlHyhQ82dMtjmvURvRwRUexcHZOiJr19ncEZDV0E/edit#gid=0)
-## Appendix B - [Group contract]()
+## Appendix B - [Group contract](https://github.com/RoaringDragon/Fruitloop/wiki/Group-Contract)
 
 
 

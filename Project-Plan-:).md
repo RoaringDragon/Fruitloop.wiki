@@ -71,8 +71,6 @@ Tools | 2.5 | 3 | 7.5 | Find alternative, Seek support | Group
 
 
 #  9. References
-Insert citations to scientific publications, websites etc. throughout the text and list the references here. Use the IBG styles for references. See “Presenting Science” https://ibg.uu.se/digitalAssets/334/c_334486-l_1-k_presenting-science-2019-en-tryck.pdf
-
 [Gurdasani D, Carstensen T, Tekola-Ayele F, Pagani L, Tachmazidou I, Hatzikotoulas K, Karthikeyan S, Iles L, Pollard MO, Choudhury A, Ritchie GRS, Xue Y, Asimit J, Nsubuga RN, Young EH, Pomilla C, Kivinen K, Rockett K, Kamali A, Doumatey AP, Asiki G, Seeley J, Sisay-Joof F, Jallow M, Tollman S, Mekonnen E, Ekong R, Oljira T, Bradman N, Bojang K, Ramsay M, Adeyemo A, Bekele E, Motala A, Norris SA, Pirie F, Kaleebu P, Kwiatkowski D, Tyler-Smith C, Rotimi C, Zeggini E, Sandhu MS. 2015. The African Genome Variation Project shapes medical genetics in Africa. Nature 517: 327–332.](https://www.zotero.org/google-docs/?lTYcoe)
 
 [Mace ES, Tai S, Gilding EK, Li Y, Prentis PJ, Bian L, Campbell BC, Hu W, Innes DJ, Han X, Cruickshank A, Dai C, Frère C, Zhang H, Hunt CH, Wang X, Shatte T, Wang M, Su Z, Jun L, Lin X, Godwin ID, Jordan DR, Wang J. 2013. Whole-genome sequencing reveals untapped genetic potential in Africa’s indigenous cereal crop sorghum - PMC. WWW document 27 August 2013: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3759062/. Accessed 1 November 2022.](https://www.zotero.org/google-docs/?lTYcoe)

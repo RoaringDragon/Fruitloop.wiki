@@ -14,7 +14,7 @@ The large-scale goal is to find variation between the indigenous species through
 This project will mainly focus on implementing the variant calling procedure as a pipeline. If time allows, the group will perform a Principal Component Analysis of the crop variants to correlate to geography and linguistic groups of Africa.
 
 # 3. Project specifications
-The first step would be to develop a preprocessing step for the Sorghum bicolor data. Some time may have to be devoted to learning how to set up Nextflow. This should then be followed by development of the variant calling pipeline, using GATK4 that should be available in UPPMAX. Functional annotation of the SNPs may be done using the snpEFF tool available in GATK4. Then appropriate post processing steps should be added, completing the main pipeline.
+The first step would be to develop a preprocessing step for the Sorghum bicolor data. Some time may have to be devoted to learning how to set up Nextflow. This should then be followed by development of the variant calling pipeline, using GATK4 available in UPPMAX. Functional annotation of the SNPs may be done using the snpEFF tool available in GATK4. Then appropriate post processing steps should be added, completing the main pipeline.
 
 The group will then attempt to do some simple analysis through PCA & admixture. These analyses could be used to compare crop diversity to geographical data (coordinates) to find patterns of domestication. This may, however, according to our client, require doing down sampling beforehand.
 

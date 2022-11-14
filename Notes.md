@@ -7,3 +7,5 @@ export NXF_HOME="/proj/snic2022-23-502/private/Fruitloop/Code/"
 module load bioinfo-tools
 module load Nextflow/20.10.0
 
+## MultiQC
+module load MultiQC/1.12

@@ -11,3 +11,6 @@ module load bioinfo-tools Nextflow/20.10.0
 ## FastQC and MultiQC and Trimming
 module load FastQC/0.11.9 MultiQC/1.12 trimmomatic/0.39
 
+## Running main_nf
+nextflow run test_script.nf -c nextflow.config -profile uppmax --project "snic2022-22-1048" --clusterOptions "-M rackham" -resume
+

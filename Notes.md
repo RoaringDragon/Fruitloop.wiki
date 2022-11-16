@@ -15,7 +15,7 @@ module load FastQC/0.11.9 MultiQC/1.12 trimmomatic/0.39
 fastp/0.23.2
 
 ## Running main_nf
-nextflow run main.nf --rawreads --outdirtrimmed --outdirqc -c nextflow.config -profile uppmax --project "snic2022-22-1048" --clusterOptions "-M rackham" -resume
+nextflow run main.nf --rawreads "path" --outdirtrimmed "path" --outdirqc "path" -c nextflow.config -profile uppmax --project "snic2022-22-1048" --clusterOptions "-M rackham" -resume
 
 /proj/snic2022-23-502/private/Fruitloop/Res/QualityControll
 /proj/snic2022-23-502/private/Fruitloop/Data/Trimmed

@@ -12,8 +12,8 @@ module load bioinfo-tools Nextflow/20.10.0
 module load bioinfo-tools Nextflow/20.10.0 MultiQC/1.12 fastp/0.23.2
 
 nextflow run main.nf --rawreads "/proj/snic2022-23-502/private/Fruitloop/Data/Sequences/Uppsala/*.gz" \
- --outdirtrimmed "/proj/snic2022-23-502/private/Fruitloop/Res/QualityControll/Uppsala" \
- --outdirqc "/proj/snic2022-23-502/private/Fruitloop/Data/Trimmed/Uppsala" \
+ --outdirtrimmed "/proj/snic2022-23-502/private/Fruitloop/Data/Trimmed/Uppsala" \
+ --outdirqc "/proj/snic2022-23-502/private/Fruitloop/Res/QualityControll/Uppsala" \
  -c nextflow.config -profile uppmax --project "snic2022-22-1048" --clusterOptions "-M rackham -resume"
 
 

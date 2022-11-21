@@ -7,8 +7,6 @@ export NXF_HOME="/proj/snic2022-23-502/private/Fruitloop/Code/"
 
 
 # Quality controll
-module load bioinfo-tools Nextflow/20.10.0 Nextflow/20.10.0 MultiQC/1.12 fastp/0.23.2
-
-tmux
+module load bioinfo-tools Nextflow/20.10.0 Nextflow/20.10.0 MultiQC/1.12 fastp/0.23.2 tmux
 
 

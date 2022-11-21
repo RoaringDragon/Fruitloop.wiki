@@ -11,9 +11,9 @@ module load bioinfo-tools Nextflow/20.10.0
 ## Quality controll and trimming
 module load bioinfo-tools Nextflow/20.10.0 MultiQC/1.12 fastp/0.23.2
 
-nextflow run main.nf --rawreads '/proj/snic2022-23-502/private/Fruitloop/Data/Sequences/testuppsala/' \
- --outdirtrimmed '/proj/snic2022-23-502/private/Fruitloop/Data/Trimmed/testuppsala2' \
- --outdirqc '/proj/snic2022-23-502/private/Fruitloop/Res/QualityControll/testuppsala2' \
- -c nextflow.config -profile uppmax --project "snic2022-22-1048" --clusterOptions "-M rackham -resume"
+nextflow run main.nf --rawreads '/proj/snic2022-23-502/private/Fruitloop/Data/Sequences/Uppsala/' \
+ --outdirtrimmed '/proj/snic2022-23-502/private/Fruitloop/Data/Trimmed/Uppsala' \
+ --outdirqc '/proj/snic2022-23-502/private/Fruitloop/Res/QualityControll/Uppsala' \
+ -c nextflow.config -profile uppmax --project "snic2022-22-1048" --clusterOptions "-M rackham"
 
 
